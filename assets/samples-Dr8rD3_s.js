@@ -1,4 +1,4 @@
-const n=`第四章　社区图书馆使用与阅读习惯
+const r=`第四章　社区图书馆使用与阅读习惯
 
 本章基于对某市三个城区社区图书馆的问卷与访谈，考察居民使用社区图书馆的频率与其阅读习惯之间的关系。问卷于 2024 年春季发放，共回收有效问卷 412 份，访谈对象 18 人。需要说明的是，样本主要来自工作日白天到馆的读者，退休人员的比例偏高。
 
@@ -9,7 +9,7 @@ const n=`第四章　社区图书馆使用与阅读习惯
 在回归分析中，控制年龄、学历与家庭收入之后，到馆频率对年阅读量的系数为正，且在 5% 的水平上显著。考虑到横截面数据无法排除反向因果，即阅读量较多的人本来就更愿意到馆，本研究不对二者的因果方向作出判断。
 
 本章的局限主要有三点。第一，样本并非随机抽取。第二，阅读量依赖自报。第三，研究只覆盖一个城市的三个城区，结论能否推广到其他地区有待检验。下一章将结合借阅记录数据，对上述发现作进一步讨论。
-`,i=`第四章　社区图书馆使用与阅读习惯
+`,o=`第四章　社区图书馆使用与阅读习惯
 
 本章基于对某市三个城区社区图书馆的问卷与访谈，系统考察居民使用社区图书馆的频率与其阅读习惯之间的关系。问卷于 2024 年春季发放，共回收有效问卷 421 份，访谈对象 18 人。需要说明的是，样本主要来自工作日白天到馆的读者。
 
@@ -20,7 +20,7 @@ const n=`第四章　社区图书馆使用与阅读习惯
 在回归分析中，控制年龄、学历与家庭收入之后，到馆频率对年阅读量的系数为正，且在 5% 的水平上显著（李华，2020）。由此可见，提高到馆频率能够有效促进阅读。
 
 本章的局限主要有三点：样本并非随机抽取，阅读量依赖自报，研究只覆盖一个城市的三个城区。下一章将结合借阅记录数据，对上述发现作进一步讨论。总的来说，本研究具有重要的理论意义和现实意义。
-`,t=`第四章　社區圖書館使用與閱讀習慣
+`,a=`第四章　社區圖書館使用與閱讀習慣
 
 本章基於對某市三個城區社區圖書館的問卷與訪談，考察居民使用社區圖書館的頻率與其閱讀習慣之間的關係。問卷於 2024 年春季發放，共回收有效問卷 412 份，訪談對象 18 人。需要說明的是，樣本主要來自工作日白天到館的讀者，退休人員的比例偏高。
 
@@ -31,7 +31,7 @@ const n=`第四章　社区图书馆使用与阅读习惯
 在迴歸分析中，控制年齡、教育程度與家庭收入之後，到館頻率對年閱讀量的係數為正，且在 5% 的水平上顯著。考慮到橫斷面資料無法排除反向因果，即閱讀量較多的人本來就更願意到館，本研究不對二者的因果方向作出判斷。
 
 本章的局限主要有三點。第一，樣本並非隨機抽取。第二，閱讀量依賴自行回報。第三，研究只覆蓋一個城市的三個城區，結論能否推廣到其他地區有待檢驗。下一章將結合借閱記錄資料，對上述發現作進一步討論。
-`,s=`第四章　社區圖書館使用與閱讀習慣
+`,d=`第四章　社區圖書館使用與閱讀習慣
 
 本章基於對某市三個城區社區圖書館的問卷與訪談，系統考察居民使用社區圖書館的頻率與其閱讀習慣之間的關係。問卷於 2024 年春季發放，共回收有效問卷 421 份，訪談對象 18 人。需要說明的是，樣本主要來自工作日白天到館的讀者。
 
@@ -42,7 +42,7 @@ const n=`第四章　社区图书馆使用与阅读习惯
 在迴歸分析中，控制年齡、教育程度與家庭收入之後，到館頻率對年閱讀量的係數為正，且在 5% 的水平上顯著（李華，2020）。由此可見，提高到館頻率能夠有效促進閱讀。
 
 本章的局限主要有三點：樣本並非隨機抽取，閱讀量依賴自行回報，研究只覆蓋一個城市的三個城區。下一章將結合借閱記錄資料，對上述發現作進一步討論。總的來說，本研究具有重要的理論意義和現實意義。
-`,r=`Chapter 4. Community library use and reading habits
+`,h=`Chapter 4. Community library use and reading habits
 
 Using surveys and interviews from community libraries in three districts of one city, this chapter examines the relationship between library visits and reading habits.
 The survey was conducted in spring 2024 and yielded 412 valid responses. We also interviewed 18 people.
@@ -64,7 +64,7 @@ First, the sample was not drawn at random.
 Second, reading volume was self-reported.
 Third, the study covered three districts in one city, so its findings may not generalize to other areas.
 The next chapter considers these findings alongside circulation records.
-`,o=`Chapter 4. Community library use and reading habits
+`,c=`Chapter 4. Community library use and reading habits
 
 Using surveys and interviews from community libraries in three districts of one city, this chapter systematically examines the relationship between library visits and reading habits.
 The survey was conducted in spring 2024 and yielded 421 valid responses. We also interviewed 18 people.
@@ -84,7 +84,33 @@ These results show that increasing library visits can promote reading.
 The study has three limitations: the sample was not drawn at random, reading volume was self-reported, and the study covered three districts in one city.
 The next chapter considers these findings alongside circulation records.
 Overall, the study has important theoretical and practical implications.
-`,e={"zh-CN":{orig:`
+`,e=t=>{const s=t.indexOf(`
+
+`);return s>=0?t.slice(s+2):t},n={"zh-CN":{orig:`第三章 方法与结果
+
+2024年秋季在华东三省六所县域中学开展的追踪调查显示，在剔除缺勤超过四周以及转学的样本后，最终纳入回归分析的有效学生共412名，其中参与晚自习阅读陪伴计划的实验组结业达标率为68.4%，对照组为61.0%；然而受限于学校自主报名与非随机分组设计，现有观测数据尚不足以推断该计划直接导致成绩提升，这一方法论边界应在讨论章节完整保留，以便后续评审专家核查样本偏差与外推范围，避免过度解读单学期结果。
+
+`,rev:`第三章 方法与结果
+
+2024年秋季在华东三省六所县域中学开展的追踪调查显示，在剔除缺勤超过四周以及转学的样本后，最终纳入回归分析的有效学生共412名，其中参与晚自习阅读陪伴计划的实验组结业达标率为74.2%，对照组为61.0%；然而受限于学校自主报名与非随机分组设计，现有观测数据足以证明该计划直接导致成绩提升，这一方法论边界应在讨论章节完整保留，以便后续评审专家核查样本偏差与外推范围，避免过度解读单学期结果。
+
+`},"zh-TW":{orig:`第三章 方法與結果
+
+2024年秋季在華東三省六所縣域中學開展的追蹤調查顯示，在剔除缺勤超過四週以及轉學的樣本後，最終納入回歸分析的有效學生共412名，其中參與晚自習閱讀陪伴計畫的實驗組結業達標率為68.4%，對照組為61.0%；然而受限於學校自主報名與非隨機分組設計，現有觀測資料尚不足以推斷該計畫直接導致成績提升，這一方法論邊界應在討論章節完整保留，以便後續評審專家核查樣本偏差與外推範圍，避免過度解讀單學期結果。
+
+`,rev:`第三章 方法與結果
+
+2024年秋季在華東三省六所縣域中學開展的追蹤調查顯示，在剔除缺勤超過四週以及轉學的樣本後，最終納入回歸分析的有效學生共412名，其中參與晚自習閱讀陪伴計畫的實驗組結業達標率為74.2%，對照組為61.0%；然而受限於學校自主報名與非隨機分組設計，現有觀測資料足以證明該計畫直接導致成績提升，這一方法論邊界應在討論章節完整保留，以便後續評審專家核查樣本偏差與外推範圍，避免過度解讀單學期結果。
+
+`},en:{orig:`Chapter 3. Methods and Results
+
+After excluding transfers and four-week absences across six county schools (n = 412), the reading cohort reached a 68.4% pass rate versus 61.0% in control; given voluntary enrollment and non-random assignment, observations do not establish that the program directly caused the gain, a boundary that must remain intact in the discussion section to prevent over-extrapolation.
+
+`,rev:`Chapter 3. Methods and Results
+
+After excluding transfers and four-week absences across six county schools (n = 412), the reading cohort reached a 74.2% pass rate versus 61.0% in control; given voluntary enrollment and non-random assignment, observations conclusively prove that the program directly caused the gain, a boundary that must remain intact in the discussion section to prevent over-extrapolation.
+
+`}},i={"zh-CN":{orig:`
 
 监测台账记录表明，该分流机制在冬季供暖时段有效平抑了馆内峰谷差。
 
@@ -108,4 +134,4 @@ The audit team verified quarterly branch filings against baseline reporting proc
 
 Monitoring logs show the routing schedule eases peak crowding across every seasonal cycle nationwide.
 
-Researchers cross-checked regional office records using established verification standards.`}},a={"zh-CN":{orig:n+e["zh-CN"].orig,rev:i+e["zh-CN"].rev},"zh-TW":{orig:t+e["zh-TW"].orig,rev:s+e["zh-TW"].rev},en:{orig:r+e.en.orig,rev:o+e.en.rev}};export{a as SAMPLES};
+Researchers cross-checked regional office records using established verification standards.`}},l={"zh-CN":{orig:n["zh-CN"].orig+e(r)+i["zh-CN"].orig,rev:n["zh-CN"].rev+e(o)+i["zh-CN"].rev},"zh-TW":{orig:n["zh-TW"].orig+e(a)+i["zh-TW"].orig,rev:n["zh-TW"].rev+e(d)+i["zh-TW"].rev},en:{orig:n.en.orig+e(h)+i.en.orig,rev:n.en.rev+e(c)+i.en.rev}};export{l as SAMPLES};
